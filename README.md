@@ -8,7 +8,18 @@
 curl -fsSL https://raw.githubusercontent.com/xpersian/9Router-Installer/main/9router-npm-script.sh -o 9router-npm-script.sh
 sudo bash 9router-npm-script.sh
 ```
+**
+# 9Router Installer
 
+**One-line installer & auto-updater for [9Router](https://github.com/decolua/9router) on any Ubuntu/Debian VPS.**
+
+## ⚡ One-line install
+
+```bash
+curl -fsSL [https://raw.githubusercontent.com/xpersian/9Router-Installer/main/9router-npm-script.sh](https://raw.githubusercontent.com/xpersian/9Router-Installer/main/9router-npm-script.sh) -o 9router-npm-script.sh
+sudo bash 9router-npm-script.sh
+```
+**
 The first run asks for your admin password, port (default `20128`) and public URL, then installs everything. **Run the same command again later and it silently updates** — reusing your saved config, no prompts.
 
 ## ✨ What it does
